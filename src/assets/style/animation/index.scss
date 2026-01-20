@@ -1,0 +1,73 @@
+/* Enter and leave animations can use different */
+
+
+/* durations and timing functions.              */
+
+.slide-fade-enter-active {
+    -webkit-animation: slide-fade-enter .5s;
+    -moz-animation: slide-fade-enter .5s;
+    -o-animation: slide-fade-enter .5s;
+    animation: slide-fade-enter .5s;
+}
+
+.slide-fade-leave-active {
+    -webkit-animation: slide-fade-leave;
+    -moz-animation: slide-fade-leave;
+    -o-animation: slide-fade-leave;
+    animation: slide-fade-leave;
+}
+
+@keyframes slide-fade-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+@-webkit-keyframes slide-fade-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+@-ms-keyframes slide-fade-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+@-o-keyframes slide-fade-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}
+
+@-moz-keyframes slide-fade-enter {
+    0% {
+        opacity: 0;
+        transform: translateY(-10%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0%);
+    }
+}

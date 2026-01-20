@@ -1,0 +1,22 @@
+{
+  "name": "dscj-admin-xg-server",
+  "version": "1.0.0",
+  "description": "学管后台服务端",
+  "author": "wsq <924384288@qq.com>",
+  "private": true,
+  "scripts": {
+    "serve": "supervisor server.js"
+  },
+  "dependencies": {
+    "axios": "^0.16.2",
+    "express": "^4.13.3"
+  },
+  "engines": {
+    "node": ">= 4.0.0",
+    "npm": ">= 3.0.0"
+  },
+  "devDependencies": {
+    "file-stream-rotator": "^0.1.0",
+    "morgan": "^1.8.2"
+  }
+}

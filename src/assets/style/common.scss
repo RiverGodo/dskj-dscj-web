@@ -1,0 +1,65 @@
+@import "./base.scss";
+.gray {
+    &::before {
+        color: #757575;
+    }
+}
+
+.orange {
+    &::before {
+        color: #F06B1D;
+    }
+}
+
+.green {
+    &::before {
+        color: #5FA137;
+    }
+}
+
+.textAlign {
+    text-align: center;
+}
+
+// pagenation
+.pager {
+    margin-top: 30px;
+    .el-pagination button.disabled {
+        color: #D3DCE6;
+        background-color: #EFF2F7;
+    }
+    .el-pager li.number {
+        line-height: 25px;
+    }
+    .el-pager li.active {
+        border-color: #8492A6;
+        background-color: #8492A6;
+    }
+    .el-pager li:hover {
+        color: #8492A6;
+    }
+    .el-pager li.active:hover {
+        color: #FFFFFF;
+    }
+    .el-pagination button:hover {
+        color: #000000;
+    }
+    .el-pagination button.disabled:hover {
+        color: #D3DCE6;
+    }
+    .el-pagination__editor:focus {
+        border-color: #000000;
+    }
+    .pagenationContainer {
+        text-align: right;
+        margin-top: 30px;
+    }
+}
+
+.td2{
+    text-indent: 2em;
+}
+.std2{
+    display: inline-block;
+    width: 2em;
+}

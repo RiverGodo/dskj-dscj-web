@@ -1,0 +1,85 @@
+@mixin videoPlayerButtonStyle {
+    .video-js:hover .vjs-big-play-button,
+    .video-js.vjs-custom-skin .vjs-big-play-button:focus,
+    .video-js.vjs-custom-skin .vjs-big-play-button:active {
+    background-color: rgba(0, 0, 0, 0.45);
+    }
+    .video-js:hover .vjs-big-play-button,
+    .video-js.vjs-custom-skin .vjs-big-play-button:focus,
+    .video-js.vjs-custom-skin .vjs-big-play-button:active {
+    background-color: rgba(0, 0, 0, 0.45);
+    border: 0px;
+    }
+    .video-js .vjs-big-play-button {
+    border: 0px;
+    }
+}
+
+@mixin videoPlayerStyle{
+    .vjs-progress-control {
+        height: 20px;
+        position: absolute;
+        top: -10px;
+        left: 0;
+        width: 100% !important;
+        z-index: 1;
+        .vjs-progress-holder {
+        width: 100%;
+        position: absolute;
+        }
+        .vjs-slider-bar {
+        background-color: #F06B1D;
+        }
+    }
+    .vjs-slider {
+        margin: 0px;
+    }
+    .vjs-play-progress {
+        background-color: #F06B1D;
+    }
+    .vjs-menu-content {
+        display: flex;
+        justify-content: center;
+        align-items: center
+    }
+    .vjs-volume-menu-button {
+        position: absolute;
+        left: 40px;
+    }
+    .vjs-current-time {
+        margin-left: 40px !important;
+    }
+    .vjs-fullscreen-control {
+        position: absolute;
+        right: 0;
+    }
+    .vjs-menu-content .vjs-slider-bar {
+        background: rgba(255, 255, 255, 0.50);
+    }
+    .vjs-load-progress {
+        background: rgba(255, 255, 255, 0.50);
+    }
+    .vjs-slider-horizontal {
+        margin: 0;
+        background: rgba(255, 255, 255, 0.50);
+    }
+    .dscj-webfont-heart {
+        cursor: pointer;
+        position: absolute;
+        right: 40px;
+        bottom: 17px;
+        height: 20px;
+        width: 20px;
+        &::before {
+            font-size: 18px;
+        }
+    }
+    .vjs-control-bar::before {
+        position: absolute;
+        content: '';
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-image: linear-gradient(-179deg, rgba(0, 0, 0, 0.00) 21%, #000000 100%);
+    }
+}

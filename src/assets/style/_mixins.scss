@@ -1,0 +1,62 @@
+@mixin commonCourseStyle {
+    .dscj-my-collections {
+        padding-bottom: 30px;
+        overflow: hidden;
+        .dscj-my-course-header {
+            margin-top: 14px;
+            height: 50px;
+            line-height: 50px;
+            background: #fff;
+            border-bottom: 1px solid #eee;
+            span {
+                margin-right: 20px;
+                padding-left: 12px;
+                padding-right: 10px;
+                display: inline-block;
+                height: 100%;
+                font-family: PingFangSC-Regular;
+                font-size: 16px;
+                color: #666666;
+                cursor: pointer;
+                letter-spacing: 0;
+            }
+            .isSelected {
+                border-bottom: 4px solid #FFC107;
+                box-sizing: border-box;
+            }
+        }
+        .dscj-my-course-body {
+            .justify_fix {
+                display: inline-block;
+                width: 100%;
+                height: 0;
+                overflow: hidden;
+            }
+            text-align: justify;
+            margin-top: 20px;
+            .public-course-item-wrap {
+                display: inline;
+            }
+        }
+    }
+}
+
+@mixin leaveTwoLine {
+    word-break: break-all;
+    overflow: hidden;
+    /*超出隐藏*/
+    text-overflow: ellipsis;
+    /*文本溢出时显示省略标记*/
+    display: -webkit-box;
+    /*设置弹性盒模型*/
+    -webkit-line-clamp: 2;
+    /*文本占的行数,如果要设置2行加...则设置为2*/
+    -webkit-box-orient: vertical;
+    /*子代元素垂直显示*/
+}
+
+@mixin oneLine{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
